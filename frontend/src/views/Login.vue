@@ -14,7 +14,9 @@
               ></v-select>
               <v-text-field
                 v-model="form.username"
-                label="用户名"
+                :label="form.userType === 'patient' ? '患者ID' : '医生ID'"
+                :hint="form.userType === 'patient' ? '请输入注册时的患者ID（10位数字）' : '请输入医生ID'"
+                persistent-hint
                 required
                 class="mt-4"
               ></v-text-field>

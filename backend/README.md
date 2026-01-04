@@ -11,7 +11,6 @@
 - **Spring Security**: 6.2（CSRF + CORS 配置）
 - **MyBatis-Plus**: 3.5.5
 - **MySQL**: 5.7+
-- **Knife4j**: 4.4.0（API 文档）
 - **JWT**: 0.12.3（认证）
 - **Apache POI**: 5.2.5（Excel 导入导出）
 - **iTextPDF**: 8.0.5（PDF 报告生成）
@@ -24,7 +23,7 @@ backend/
 │   ├── main/
 │   │   ├── java/com/flyinghorse/hospital/
 │   │   │   ├── common/          # 通用类（Result等）
-│   │   │   ├── config/          # 配置类（SecurityConfig等）
+│   │   │   ├── config/          # 配置类（SecurityConfig）
 │   │   │   ├── controller/      # 控制器层
 │   │   │   ├── dto/             # 数据传输对象
 │   │   │   ├── entity/          # 实体类
